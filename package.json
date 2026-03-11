@@ -1,0 +1,21 @@
+{
+  "name": "smartcarbot",
+  "version": "1.0.0",
+  "description": "NLP-powered Car Recommendation Chatbot using Firebase",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+    
+  },
+  "dependencies": {
+    "@nlpjs/core": "^5.0.0-alpha.5",
+    "@nlpjs/lang-en": "^5.0.0-alpha.5",
+    "@nlpjs/nlp": "^5.0.0-alpha.5",
+    "body-parser": "^1.20.4",
+    "express": "^4.22.1",
+    "express-session": "^1.19.0",
+    "firebase-admin": "^12.7.0",
+    "natural": "^6.12.0",
+    "node-nlp": "^5.0.0-alpha.5"
+  }
+}
